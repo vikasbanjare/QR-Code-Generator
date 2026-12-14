@@ -382,10 +382,4 @@
 <path d="M1160,524 L1176,522" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
 <ellipse cx="1176" cy="540" rx="9" ry="6" fill="#F47EB6" opacity="0.85"/>
 </g>
-<rect x="1610" y="92" width="214" height="82" rx="18" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
-<text x="1632" y="155" class="pp" font-size="58" fill="#F58220" letter-spacing="1">ECH</text>
-<path d="M1750,133 A28,28 0 1 1 1783.6,160.4" fill="none" stroke="#F58220" stroke-width="5" stroke-linecap="round"/>
-<path d="M1757,133 A21,21 0 1 1 1782.2,153.6" fill="none" stroke="#043B72" stroke-width="5" stroke-linecap="round"/>
-<path d="M1764,133 A14,14 0 1 1 1780.8,146.7" fill="none" stroke="#F58220" stroke-width="5" stroke-linecap="round"/>
-<path d="M1771,133 A7,7 0 1 1 1779.4,139.9" fill="none" stroke="#043B72" stroke-width="5" stroke-linecap="round"/>
 </g></svg>

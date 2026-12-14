@@ -257,13 +257,6 @@ add(f'<ellipse cx="1176" cy="540" rx="9" ry="6" fill="{PINK}" opacity="0.85"/>')
 
 add("</g>")  # scene
 
-# ------------------------------------------------------------------ ECHO badge (kept from the original)
-add(f'<rect x="1610" y="92" width="214" height="82" rx="18" fill="{WHITE}" stroke="{INK}" stroke-width="5"/>')
-add(f'<text x="1632" y="155" class="pp" font-size="58" fill="{ECHO_ORANGE}" letter-spacing="1">ECH</text>')
-cx, cy = 1778, 133
-for r, col in [(28, ECHO_ORANGE), (21, ECHO_NAVY), (14, ECHO_ORANGE), (7, ECHO_NAVY)]:
-    add(f'<path d="M{cx-r},{cy} A{r},{r} 0 1 1 {cx+r*0.2:.1f},{cy+r*0.98:.1f}" fill="none" stroke="{col}" stroke-width="5" stroke-linecap="round"/>')
-
 add("</g></svg>")
 open(os.path.join(HERE, "echo_truck_cover.svg"), "w").write("\n".join(o))
 print("ok")
