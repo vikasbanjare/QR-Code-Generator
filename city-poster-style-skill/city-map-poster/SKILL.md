@@ -353,3 +353,33 @@ Irani chai) and others.
 4. A **lettering list**: every sticker phrase, script and sign, with its position, for the
    type pass
 5. The **QA checklist** (§2 Step 4) for the user to tick off
+
+---
+
+## 7. Production pipeline (how to actually make it with AI tools)
+
+Asking for the whole poster in one prompt fails. A poster in this style has 30–40 elements,
+and a single generation smudges the small faces, gets landmarks wrong, makes outline weight
+uneven, adds gradients and garbles every word. Build it in layers instead:
+
+1. **Brief**: fill the research sheet (§2 Step 1) and pick variant A or B.
+2. **Layout skeleton as code (no credits)**: build an SVG at the final size with the stamp frame,
+   road path (A) or crowd ring (B), a box for each vignette, the burst positions and blank
+   signboards. This fixes the composition exactly before anything is generated.
+3. **Style tile**: generate ONE vignette (e.g. the food couple) with the §3.2 prompt.
+   Iterate until outline weight, palette, cheeks and halftone match the references. That
+   image becomes the **style reference** for every later generation.
+4. **Vignettes**: generate each scene separately from the style tile, using a model that accepts
+   a reference image (GPT-image, Nano Banana, Seedream, Flux Kontext). Generate on flat yellow,
+   then remove the backgrounds.
+5. **Assemble**: either place the cut-outs into the SVG skeleton, or feed the skeleton plus
+   the cut-outs to an image-edit model and ask it to "merge into one continuous illustration,
+   keep every element", which unifies the line work and fills the gaps with motifs.
+6. **Unifying pass**: one light image-to-image or upscale pass over the full composite so
+   the outlines and colours read as one artwork.
+7. **Type and brand in vector**: set every sticker, script, sign and logo as real type
+   (Noto Sans Kannada/Devanagari/Tamil for scripts, a bouncy display script for slang,
+   heavy extruded sans for the title) with the starbursts drawn as vectors. Spelling is exact.
+8. **Optional vectorize**: trace the artwork so it opens as editable paths in Illustrator, Figma
+   or Express.
+9. **QA**: render the result, look at it, and run the checklist in §2 Step 4.
