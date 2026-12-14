@@ -21,3 +21,12 @@ Files:
 
 Note: the ECHO skills forbid text in AI-generated covers. Here the text is real vector type,
 so it is spelled exactly; drop the stickers if the cover must stay text-free.
+
+## ECHO cover 2: "tightening the load" (truck + steel coils)
+
+`echo_truck_cover.svg` / `.png` (generator: `build_truck.py`). The supplied ECHO render, redrawn
+element for element in the poster style: the same truck, three coils on wooden blocks, three
+chains, the worker pulling the chain binder, the ghat road with white barrier blocks, the cliff,
+distant hills, gravel and the ECHO badge. Nothing is added. Only the rendering changes (bold
+black outlines, flat cel-shaded fills, halftone, pattern strata) and the colours come from the
+map palette: sunshine-yellow sky, green stamp frame, leaf greens, terracotta, sky blue and charcoal road.
